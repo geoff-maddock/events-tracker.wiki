@@ -33,6 +33,6 @@ Completed development and future plans for the project
 * [v2021.11.28 - Stable Release](https://github.com/geoff-maddock/events-tracker/releases/tag/v2021.11.28)
 * [v2021.2.1-BETA - Catching up release](https://github.com/geoff-maddock/events-tracker/releases/tag/v2021.2.1-BETA)
 * [v2017.8.3-Beta - Working initial minor release](https://github.com/geoff-maddock/events-tracker/releases/tag/v.0.1.0)
-  ** Core features
-  ** Filtering and Permissions
-  ** Basic Unit Testing
+  **Core features
+  **Filtering and Permissions
+  **Basic Unit Testing
