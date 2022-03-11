@@ -1,7 +1,7 @@
 Events Tracker is a tool to build a guide and calendar of events, weekly and monthly series, promoters, artists, producers, djs, venues and other entities.  Run an instance to create your own community where events, event series, entities, attendees and other objects can be added, tagged maintained and followed.
 
 ## Running Instances
-[https://arcane.city](Arcane City)
+[Arcane City](https://arcane.city)
 
 ## Homepage
 [https://geoff-maddock.github.io/events-tracker/](https://geoff-maddock.github.io/events-tracker/)
@@ -18,17 +18,21 @@ I've been involved with promoting and performing at events for over 20 years, an
 * Tagging events and entities for better categorization and searchability.
 * Calendar layout of all events and recurring events
 * Threaded events forum where posts can be linked to events, entities or topics.
+* Google Events Schema data added to all events for indexing
 
 ## Roadmap
 Completed development and future plans for the project
 
-- Fall Sprint 2017
-- Release v.1.0.0 2018
+### Future
+* Add in way to relate entity to audio sources (soundcloud, bandcamp, youtube) and players that can be staticly or dynamically populated.
+* Add method to embed content on other pages, improve sharing.
+* Add dynamic card that can be used to feature content such as audio and video on the homepage or in a section of other pages
+* Add user personalized events list section
 
 ### Completed
 * [v2021.11.28 - Stable Release](https://github.com/geoff-maddock/events-tracker/releases/tag/v2021.11.28)
 * [v2021.2.1-BETA - Catching up release](https://github.com/geoff-maddock/events-tracker/releases/tag/v2021.2.1-BETA)
 * [v2017.8.3-Beta - Working initial minor release](https://github.com/geoff-maddock/events-tracker/releases/tag/v.0.1.0)
-  ** Core features
-  ** Filtering and Permissions
-  ** Basic Unit Testing
+ ** Core features
+ ** Filtering and Permissions
+ ** Basic Unit Testing
